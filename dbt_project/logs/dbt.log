@@ -1,0 +1,21 @@
+==================== 2026-12-20T19:38:30.630420Z | 01a294f6-795a-7523-b21b-2f570a9842ab ====================
+19:38:30.634106 [info ]: Installing dbt project and profile setup
+19:38:30.635122 [info ]: Warning A dbt_project.yml already exists in this directory; skipping sample project creation.
+19:38:30.636587 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+19:39:22.046708 [info ]: Info Using existing profile 'my_first_dbt_project'
+19:39:22.047465 [info ]: Success Set profile 'my_first_dbt_project' in dbt_project.yml
+19:39:22.047707 [info ]: Validating profile inputs, adapters, and connection
+
+19:39:22.047961 [info ]: dbt 2.0.20
+19:39:22.050623 [info ]: Started loading project
+19:39:22.073789 [info ]: Loading ~/.dbt/profiles.yml
+19:39:22.076039 [info ]: Finished loading project [  0.03s]
+19:39:22.078706 [error]: [IoError (dbt1001)]: Profile 'weather_data_pipeline' not found in profiles.yml
+  --> ./dbt_project.yml:6:10
+19:39:22.249927 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' with 1 error [51.6s]
+==================== 2026-12-21T12:13:11.639085Z | 01a29885-2250-7821-bfc8-21b01c77d8d7 ====================
+12:13:14.949739 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [3.3s]
