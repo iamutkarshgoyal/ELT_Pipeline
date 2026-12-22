@@ -1,21 +1,46 @@
-==================== 2026-12-20T19:38:30.630420Z | 01a294f6-795a-7523-b21b-2f570a9842ab ====================
-19:38:30.634106 [info ]: Installing dbt project and profile setup
-19:38:30.635122 [info ]: Warning A dbt_project.yml already exists in this directory; skipping sample project creation.
-19:38:30.636587 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
-19:39:22.046708 [info ]: Info Using existing profile 'my_first_dbt_project'
-19:39:22.047465 [info ]: Success Set profile 'my_first_dbt_project' in dbt_project.yml
-19:39:22.047707 [info ]: Validating profile inputs, adapters, and connection
+==================== 2026-12-21T18:45:26.314306Z | 01a299ec-3e9e-74e1-b045-23ccb3dcf57e ====================
+18:45:26.317274 [info ]: Installing dbt project and profile setup
+18:45:26.321331 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+18:45:26.322351 [info ]: Success Project created successfully!
+18:45:26.322504 [info ]: Info Project name: jaffle_shop
+18:45:26.322513 [info ]: Info Project directory: jaffle_shop
+18:45:50.541439 [info ]: Info Using existing profile 'jaffle_shop'
+18:45:50.542620 [info ]: Success Set profile 'jaffle_shop' in dbt_project.yml
+18:45:50.542894 [info ]: Validating profile inputs, adapters, and connection
 
-19:39:22.047961 [info ]: dbt 2.0.20
-19:39:22.050623 [info ]: Started loading project
-19:39:22.073789 [info ]: Loading ~/.dbt/profiles.yml
-19:39:22.076039 [info ]: Finished loading project [  0.03s]
-19:39:22.078706 [error]: [IoError (dbt1001)]: Profile 'weather_data_pipeline' not found in profiles.yml
-  --> ./dbt_project.yml:6:10
-19:39:22.249927 [info ]: 
+18:45:50.543121 [info ]: dbt 2.0.20
+18:45:50.545838 [info ]: Started loading project
+18:45:50.570313 [info ]: Loading ~/.dbt/profiles.yml
+18:45:50.578492 [info ]: Finished loading project [  0.03s]
+18:45:50.581701 [info ]: Started debugging
+18:45:50.582641 [info ]: Debugging profile: dev
+18:45:50.582666 [info ]: Debugging dbt version: 2.0.20
+18:45:50.582795 [info ]: Debugging platform: macos aarch64 (unix)
+18:45:50.583105 [info ]: Debugging adapter type: snowflake (remote)
+18:45:50.594670 [info ]: Debugging dependencies:
+  git: OK
+18:45:50.596528 [info ]: Debugging connection:
+  "account": "IVJZYGP-FZ37687",
+  "user": "utogoyal.ug@gmail.com",
+  "database": "WEATHER_DB",
+  "warehouse": "DBT_WH",
+  "schema": "WEATHER_SCHEMA",
+  "role": "ACCOUNTADMIN"
+18:45:50.603552 [debug]: Snowflake driver resolved: snowflake 0.21.0.dev+dbt0.21.26
+18:45:51.834821 [debug]: borrow_tlocal_connection() took 1.233348417s
+18:45:51.839919 [debug]: create_debug_span(...).entered() took 573.666µs
+18:45:51.983836 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 143.597041ms
+18:45:51.983859 [debug]: reader.schema() took 292ns
+18:45:51.988759 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 148.808125ms
+18:45:51.991236 [debug]: concat_batches + normalize_result_column_names took 2.446791ms
+18:45:51.991648 [debug]: record_current_span_status_from_attrs took 392.208µs
+18:45:51.991852 [debug]: Query executed on node unknown:
+select 1 as id
+18:45:51.992109 [debug]: drop(query_span_guard) (span exit/export) took 448.167µs
+18:45:51.994252 [debug]: adapter.execute() (full call, incl. adbc_execute_with_options) took 159.382542ms
+18:45:51.994609 [info ]: Debugging connection test: OK (1.4s)
+18:45:51.995361 [info ]: Debugged All checks passed!
+18:45:51.995658 [info ]: Finished debugging [  1.41s]
+18:45:52.460370 [info ]: 
 ==================== Execution Summary =====================
-Finished 'init' with 1 error [51.6s]
-==================== 2026-12-21T12:13:11.639085Z | 01a29885-2250-7821-bfc8-21b01c77d8d7 ====================
-12:13:14.949739 [info ]: 
-==================== Execution Summary =====================
-Finished 'internal' successfully [3.3s]
+Finished 'init' successfully for target 'dev' [26.1s]

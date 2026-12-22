@@ -1,0 +1,42 @@
+version : 2
+
+sources:
+  - name: weather_data
+    database: weather_db
+    schema: weather_schema
+    tables:
+      - name: daily_weather_data
+        description: Table containing daily weather data for various cities in India.
+      - name: hourly_weather_data
+        description: Table containing hourly weather data for various cities in India.
+      - name: indian_city
+        description: Table containing information about cities in India.
+
+models:
+  - name: stg_city_weather_data
+    description: Indian city data for the weather data project
+    columns:
+      - name: city
+        description: The unique key for each city.
+        data_tests:
+          - not_null
+          - unique
+
+  - name: stg_daily_weather_data
+    description: Daily weather data for the weather data project
+    columns:
+      - name: city
+        description: The unique key for each city.
+        data_tests:
+          - not_null
+          - unique
+
+
+  - name: stg_hourly_weather_data
+    description: Hourly weather data for the weather data project
+    columns:
+      - name: city
+        description: The unique key for each city.
+        data_tests:
+          - not_null
+          - unique

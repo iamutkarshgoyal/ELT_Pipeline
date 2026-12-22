@@ -151,7 +151,7 @@ hourly_dataframe.columns = [col.upper() for col in hourly_dataframe.columns]
 daily_dataframe.columns = [col.upper() for col in daily_dataframe.columns]
 daily_dataframe["WEATHER_DATE"] = daily_dataframe["DATE"].dt.date
 daily_dataframe.drop(columns = ["DATE"], inplace = True)
-hourly_dataframe["WEATHER_DATE"] = hourly_dataframe["DATE"].dt.date
+hourly_dataframe["WEATHER_DATETIME"] = hourly_dataframe["DATE"].dt.strftime("%Y-%m-%d %H:%M:%S")
 hourly_dataframe.drop(columns = ["DATE"], inplace = True)
 
 hourly_dataframe["LATITUDE"] = response.Latitude()
@@ -166,6 +166,6 @@ daily_dataframe["SUNRISE"] = pd.to_datetime(daily_dataframe["SUNRISE"], errors =
 
 
 
-snowflake_connection.write_pandas(hourly_dataframe, "HOURLY_WEATHER_DATA", auto_create_table=False, overwrite=False)    
-snowflake_connection.write_pandas(daily_dataframe, "DAILY_WEATHER_DATA", auto_create_table=False, overwrite=False)
+snowflake_connection.write_pandas(hourly_dataframe, "HOURLY_WEATHER_DATA", auto_create_table=False, overwrite=True)    
+snowflake_connection.write_pandas(daily_dataframe, "DAILY_WEATHER_DATA", auto_create_table=False, overwrite=True)
 
