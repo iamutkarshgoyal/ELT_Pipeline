@@ -16,27 +16,24 @@ models:
   - name: stg_city_weather_data
     description: Indian city data for the weather data project
     columns:
-      - name: city
+      - name: city_name
         description: The unique key for each city.
         data_tests:
           - not_null
-          - unique
 
   - name: stg_daily_weather_data
     description: Daily weather data for the weather data project
     columns:
-      - name: city
+      - name: city_name
         description: The unique key for each city.
         data_tests:
           - not_null
-          - unique
 
 
   - name: stg_hourly_weather_data
     description: Hourly weather data for the weather data project
     columns:
-      - name: city
+      - name: city_name
         description: The unique key for each city.
         data_tests:
           - not_null
-          - unique

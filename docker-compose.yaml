@@ -1,0 +1,25 @@
+services:
+  airflow:
+    image: apache/airflow:3.3.2-python3.11
+    command: standalone
+    restart: unless-stopped
+    ports:
+      - "8081:8080"
+    env_file:
+      - .env
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/dags
+      _PIP_ADDITIONAL_REQUIREMENTS: "dbt-snowflake snowflake-connector-python requests pandas snowflake-snowpark-python openmeteo-requests requests_cache retry_requests snowflake-snowpark-python[modin]"
+    volumes:
+      - airflow_data:/opt/airflow
+      - ./airflow/dags:/opt/airflow/dags
+      - ./airflow/logs:/opt/airflow/logs
+      - ./airflow/plugins:/opt/airflow/plugins
+      - ./airflow/config:/opt/airflow/config
+      - ./data_ingestion:/opt/airflow/data_ingestion:ro
+      - ./dbt_project:/opt/airflow/dbt_project
+      - ~/.dbt:/home/airflow/.dbt
+
+volumes:
+  airflow_data:

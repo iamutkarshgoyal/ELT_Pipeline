@@ -1,0 +1,852 @@
+[2026-12-23T16:05:13.946+0000] {processor.py:161} INFO - Started process (PID=52) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:05:13.948+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:05:13.954+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:05:13.954+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:05:13.975+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:05:13.980+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:05:13.980+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:05:13.999+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:05:13.999+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:05:14.001+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:05:14.001+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:05:14.003+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:05:14.003+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:05:14.007+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:05:14.007+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:05:14.011+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:05:14.011+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:05:14.012+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:05:14.012+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:05:14.023+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.081 seconds
+[2026-12-23T16:05:44.456+0000] {processor.py:161} INFO - Started process (PID=116) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:05:44.457+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:05:44.458+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:05:44.458+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:05:44.476+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:05:44.530+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:05:44.530+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:05:44.541+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:05:44.541+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:05:44.543+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:05:44.543+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:05:44.543+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:05:44.543+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:05:44.546+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:05:44.546+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:05:44.548+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:05:44.548+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:05:44.548+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:05:44.548+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:05:44.552+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.100 seconds
+[2026-12-23T16:06:14.565+0000] {processor.py:161} INFO - Started process (PID=174) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:06:14.565+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:06:14.566+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:06:14.566+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:06:14.578+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:06:14.588+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:06:14.588+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:06:14.597+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:06:14.597+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:06:14.599+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:06:14.598+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:06:14.599+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:06:14.599+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:06:14.604+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:06:14.604+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:06:14.606+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:06:14.606+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:06:14.606+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:06:14.606+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:06:14.609+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.047 seconds
+[2026-12-23T16:06:45.167+0000] {processor.py:161} INFO - Started process (PID=238) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:06:45.169+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:06:45.170+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:06:45.170+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:06:45.180+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:06:45.187+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:06:45.187+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:06:45.196+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:06:45.196+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:06:45.198+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:06:45.198+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:06:45.199+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:06:45.199+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:06:45.203+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:06:45.203+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:06:45.205+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:06:45.205+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:06:45.205+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:06:45.205+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:06:45.211+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.048 seconds
+[2026-12-23T16:07:15.774+0000] {processor.py:161} INFO - Started process (PID=296) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:07:15.774+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:07:15.775+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:07:15.775+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:07:15.788+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:07:15.793+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:07:15.793+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:07:15.801+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:07:15.801+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:07:15.802+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:07:15.802+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:07:15.803+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:07:15.803+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:07:15.806+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:07:15.806+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:07:15.808+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:07:15.808+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:07:15.808+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:07:15.808+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:07:15.814+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.043 seconds
+[2026-12-23T16:07:46.505+0000] {processor.py:161} INFO - Started process (PID=354) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:07:46.506+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:07:46.507+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:07:46.507+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:07:46.518+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:07:46.526+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:07:46.526+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:07:46.537+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:07:46.536+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:07:46.540+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:07:46.540+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:07:46.540+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:07:46.540+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:07:46.546+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:07:46.546+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:07:46.548+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:07:46.548+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:07:46.549+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:07:46.549+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:07:46.556+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.053 seconds
+[2026-12-23T16:08:17.316+0000] {processor.py:161} INFO - Started process (PID=412) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:08:17.320+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:08:17.321+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:08:17.321+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:08:17.333+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:08:17.342+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:08:17.342+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:08:17.355+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:08:17.355+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:08:17.359+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:08:17.358+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:08:17.359+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:08:17.359+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:08:17.365+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:08:17.365+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:08:17.369+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:08:17.369+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:08:17.369+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:08:17.369+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:08:17.373+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.061 seconds
+[2026-12-23T16:08:47.844+0000] {processor.py:161} INFO - Started process (PID=470) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:08:47.846+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:08:47.847+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:08:47.847+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:08:47.857+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:08:47.864+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:08:47.864+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:08:47.874+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:08:47.874+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:08:47.877+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:08:47.877+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:08:47.877+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:08:47.877+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:08:47.881+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:08:47.881+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:08:47.883+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:08:47.883+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:08:47.883+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:08:47.883+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:08:47.889+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.047 seconds
+[2026-12-23T16:09:18.376+0000] {processor.py:161} INFO - Started process (PID=528) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:09:18.376+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:09:18.377+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:09:18.377+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:09:18.387+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:09:18.395+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:09:18.395+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:09:18.405+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:09:18.405+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:09:18.407+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:09:18.407+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:09:18.409+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:09:18.409+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:09:18.412+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:09:18.412+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:09:18.415+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:09:18.415+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:09:18.415+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:09:18.415+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:09:18.420+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.047 seconds
+[2026-12-23T16:09:48.988+0000] {processor.py:161} INFO - Started process (PID=586) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:09:48.989+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:09:48.990+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:09:48.989+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:09:48.998+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:09:49.005+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:09:49.005+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:09:49.012+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:09:49.012+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:09:49.014+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:09:49.014+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:09:49.014+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:09:49.014+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:09:49.018+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:09:49.018+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:09:49.020+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:09:49.020+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:09:49.020+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:09:49.020+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:09:49.024+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.038 seconds
+[2026-12-23T16:10:19.598+0000] {processor.py:161} INFO - Started process (PID=644) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:10:19.599+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:10:19.600+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:10:19.600+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:10:19.610+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:10:19.618+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:10:19.618+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:10:19.625+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:10:19.625+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:10:19.627+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:10:19.627+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:10:19.628+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:10:19.628+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:10:19.630+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:10:19.630+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:10:19.632+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:10:19.632+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:10:19.632+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:10:19.632+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:10:19.635+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.040 seconds
+[2026-12-23T16:10:50.206+0000] {processor.py:161} INFO - Started process (PID=702) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:10:50.206+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:10:50.209+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:10:50.209+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:10:50.222+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:10:50.227+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:10:50.227+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:10:50.234+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:10:50.234+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:10:50.236+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:10:50.236+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:10:50.237+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:10:50.237+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:10:50.240+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:10:50.240+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:10:50.243+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:10:50.243+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:10:50.243+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:10:50.243+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:10:50.249+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.045 seconds
+[2026-12-23T16:11:20.798+0000] {processor.py:161} INFO - Started process (PID=760) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:11:20.798+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:11:20.799+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:11:20.799+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:11:20.809+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:11:20.816+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:11:20.816+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:11:20.824+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:11:20.824+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:11:20.826+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:11:20.826+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:11:20.829+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:11:20.829+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:11:20.832+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:11:20.832+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:11:20.835+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:11:20.835+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:11:20.835+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:11:20.835+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:11:20.839+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.045 seconds
+[2026-12-23T16:11:51.426+0000] {processor.py:161} INFO - Started process (PID=818) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:11:51.427+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:11:51.429+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:11:51.429+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:11:51.445+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:11:51.453+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:11:51.453+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:11:51.461+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:11:51.460+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:11:51.463+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:11:51.462+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:11:51.464+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:11:51.464+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:11:51.466+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:11:51.466+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:11:51.468+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:11:51.468+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:11:51.469+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:11:51.469+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:11:51.474+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.050 seconds
+[2026-12-23T16:12:22.113+0000] {processor.py:161} INFO - Started process (PID=876) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:12:22.114+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:12:22.115+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:12:22.115+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:12:22.130+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:12:22.136+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:12:22.136+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:12:22.144+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:12:22.144+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:12:22.146+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:12:22.146+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:12:22.147+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:12:22.147+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:12:22.149+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:12:22.149+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:12:22.153+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:12:22.153+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:12:22.154+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:12:22.154+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:12:22.157+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.047 seconds
+[2026-12-23T16:12:52.654+0000] {processor.py:161} INFO - Started process (PID=934) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:12:52.654+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:12:52.656+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:12:52.655+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:12:52.670+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:12:52.676+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:12:52.676+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:12:52.685+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:12:52.685+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:12:52.689+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:12:52.687+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:12:52.690+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:12:52.690+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:12:52.692+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:12:52.692+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:12:52.697+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:12:52.697+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:12:52.697+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:12:52.697+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:12:52.703+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.052 seconds
+[2026-12-23T16:13:23.363+0000] {processor.py:161} INFO - Started process (PID=992) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:13:23.363+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:13:23.366+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:13:23.365+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:13:23.380+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:13:23.386+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:13:23.386+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:13:23.397+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:13:23.397+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:13:23.400+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:13:23.400+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:13:23.401+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:13:23.401+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:13:23.405+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:13:23.405+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:13:23.407+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:13:23.407+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:13:23.408+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:13:23.407+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:13:23.414+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.054 seconds
+[2026-12-23T16:13:54.041+0000] {processor.py:161} INFO - Started process (PID=1050) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:13:54.043+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:13:54.044+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:13:54.044+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:13:54.054+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:13:54.062+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:13:54.062+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:13:54.073+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:13:54.073+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:13:54.076+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:13:54.075+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:13:54.076+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:13:54.076+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:13:54.080+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:13:54.079+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:13:54.082+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:13:54.082+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:13:54.083+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:13:54.083+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:13:54.088+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.049 seconds
+[2026-12-23T16:14:24.734+0000] {processor.py:161} INFO - Started process (PID=1108) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:14:24.734+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:14:24.735+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:14:24.735+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:14:24.749+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:14:24.756+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:14:24.756+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:14:24.764+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:14:24.764+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:14:24.766+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:14:24.765+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:14:24.767+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:14:24.767+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:14:24.770+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:14:24.770+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:14:24.772+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:14:24.772+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:14:24.772+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:14:24.772+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:14:24.778+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.047 seconds
+[2026-12-23T16:14:55.353+0000] {processor.py:161} INFO - Started process (PID=1166) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:14:55.354+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:14:55.355+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:14:55.355+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:14:55.366+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:14:55.373+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:14:55.373+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:14:55.385+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:14:55.384+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:14:55.387+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:14:55.387+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:14:55.388+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:14:55.388+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:14:55.391+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:14:55.391+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:14:55.394+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:14:55.393+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:14:55.395+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:14:55.395+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:14:55.402+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.052 seconds
+[2026-12-23T16:15:26.164+0000] {processor.py:161} INFO - Started process (PID=1224) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:15:26.165+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:15:26.165+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:15:26.165+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:15:26.176+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:15:26.181+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:15:26.180+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:15:26.187+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:15:26.187+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:15:26.189+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:15:26.189+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:15:26.189+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:15:26.189+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:15:26.191+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:15:26.191+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:15:26.194+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:15:26.194+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:15:26.194+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:15:26.194+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:15:26.197+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.036 seconds
+[2026-12-23T16:15:56.612+0000] {processor.py:161} INFO - Started process (PID=1282) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:15:56.612+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:15:56.613+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:15:56.613+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:15:56.622+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:15:56.628+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:15:56.628+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:15:56.636+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:15:56.635+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:15:56.637+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:15:56.637+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:15:56.637+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:15:56.637+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:15:56.639+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:15:56.639+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:15:56.641+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:15:56.641+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:15:56.641+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:15:56.641+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:15:56.645+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.035 seconds
+[2026-12-23T16:16:27.087+0000] {processor.py:161} INFO - Started process (PID=1340) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:16:27.087+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:16:27.088+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:16:27.088+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:16:27.098+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:16:27.102+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:16:27.102+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:16:27.109+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:16:27.109+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:16:27.111+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:16:27.110+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:16:27.111+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:16:27.111+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:16:27.113+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:16:27.113+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:16:27.115+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:16:27.115+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:16:27.115+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:16:27.115+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:16:27.119+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.034 seconds
+[2026-12-23T16:16:57.557+0000] {processor.py:161} INFO - Started process (PID=1398) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:16:57.558+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:16:57.559+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:16:57.559+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:16:57.568+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:16:57.573+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:16:57.573+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:16:57.580+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:16:57.580+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:16:57.581+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:16:57.581+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:16:57.581+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:16:57.581+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:16:57.583+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:16:57.583+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:16:57.585+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:16:57.585+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:16:57.585+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:16:57.585+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:16:57.589+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.034 seconds
+[2026-12-23T16:17:27.965+0000] {processor.py:161} INFO - Started process (PID=1456) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:17:27.966+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:17:27.967+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:17:27.967+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:17:27.978+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:17:27.987+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:17:27.987+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:17:27.996+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:17:27.996+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:17:27.997+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:17:27.997+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:17:27.998+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:17:27.998+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:17:28.000+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:17:28.000+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:17:28.002+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:17:28.002+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:17:28.003+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:17:28.003+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:17:28.007+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.046 seconds
+[2026-12-23T16:17:58.489+0000] {processor.py:161} INFO - Started process (PID=1514) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:17:58.490+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:17:58.491+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:17:58.490+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:17:58.500+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:17:58.505+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:17:58.505+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:17:58.512+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:17:58.512+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:17:58.513+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:17:58.513+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:17:58.514+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:17:58.514+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:17:58.516+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:17:58.516+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:17:58.518+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:17:58.518+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:17:58.518+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:17:58.518+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:17:58.522+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.035 seconds
+[2026-12-23T16:18:29.090+0000] {processor.py:161} INFO - Started process (PID=1572) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:18:29.090+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:18:29.091+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:18:29.091+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:18:29.100+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:18:29.105+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:18:29.105+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:18:29.112+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:18:29.112+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:18:29.113+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:18:29.113+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:18:29.114+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:18:29.114+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:18:29.116+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:18:29.116+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:18:29.118+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:18:29.118+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:18:29.118+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:18:29.118+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:18:29.124+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.037 seconds
+[2026-12-23T16:18:59.642+0000] {processor.py:161} INFO - Started process (PID=1630) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:18:59.643+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:18:59.643+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:18:59.643+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:18:59.653+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:18:59.658+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:18:59.657+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:18:59.664+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:18:59.664+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:18:59.666+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:18:59.666+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:18:59.666+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:18:59.666+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:18:59.668+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:18:59.668+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:18:59.670+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:18:59.670+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:18:59.670+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:18:59.670+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:18:59.674+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.034 seconds
+[2026-12-23T16:19:30.336+0000] {processor.py:161} INFO - Started process (PID=1688) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:19:30.336+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:19:30.337+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:19:30.337+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:19:30.351+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:19:30.360+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:19:30.359+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:19:30.369+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:19:30.369+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:19:30.370+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:19:30.370+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:19:30.370+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:19:30.370+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:19:30.373+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:19:30.373+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:19:30.375+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:19:30.375+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:19:30.375+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:19:30.375+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:19:30.379+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.046 seconds
+[2026-12-23T16:20:00.962+0000] {processor.py:161} INFO - Started process (PID=1746) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:20:00.962+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:20:00.964+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:20:00.964+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:20:00.976+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:20:00.982+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:20:00.982+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:20:00.991+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:20:00.991+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:20:00.992+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:20:00.992+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:20:00.992+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:20:00.992+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:20:00.995+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:20:00.995+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:20:00.997+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:20:00.997+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:20:00.997+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:20:00.997+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:20:01.000+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.041 seconds
+[2026-12-23T16:20:31.720+0000] {processor.py:161} INFO - Started process (PID=1810) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:20:31.721+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:20:31.722+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:20:31.722+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:20:31.735+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:20:31.742+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:20:31.742+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:20:31.751+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:20:31.751+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:20:31.753+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:20:31.752+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:20:31.754+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:20:31.754+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:20:31.758+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:20:31.758+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:20:31.760+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:20:31.760+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:20:31.761+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:20:31.761+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:20:31.764+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.046 seconds
+[2026-12-23T16:21:02.672+0000] {processor.py:161} INFO - Started process (PID=1868) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:21:02.673+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:21:02.674+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:21:02.673+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:21:02.683+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:21:02.689+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:21:02.689+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:21:02.697+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:21:02.697+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:21:02.699+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:21:02.699+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:21:02.700+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:21:02.700+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:21:02.767+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:21:02.767+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:21:02.769+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:21:02.769+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:21:02.769+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:21:02.769+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:21:02.772+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.103 seconds
+[2026-12-23T16:21:32.784+0000] {processor.py:161} INFO - Started process (PID=1927) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:21:32.784+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:21:32.785+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:21:32.785+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:21:32.794+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:21:32.798+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:21:32.798+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:21:32.805+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:21:32.805+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:21:32.806+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:21:32.806+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:21:32.806+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:21:32.806+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:21:32.808+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:21:32.808+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:21:32.810+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:21:32.810+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:21:32.810+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:21:32.810+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:21:32.813+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.032 seconds
+[2026-12-23T16:22:03.011+0000] {processor.py:161} INFO - Started process (PID=1984) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:22:03.011+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:22:03.012+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:22:03.012+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:22:03.027+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:22:03.032+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:22:03.032+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:22:03.040+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:22:03.040+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:22:03.042+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:22:03.042+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:22:03.042+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:22:03.042+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:22:03.045+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:22:03.045+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:22:03.046+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:22:03.046+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:22:03.046+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:22:03.046+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:22:03.050+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.041 seconds
+[2026-12-23T16:22:33.763+0000] {processor.py:161} INFO - Started process (PID=2042) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:22:33.765+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:22:33.766+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:22:33.766+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:22:33.776+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:22:33.782+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:22:33.782+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:22:33.791+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:22:33.791+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:22:33.794+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:22:33.794+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:22:33.795+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:22:33.794+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:22:33.797+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:22:33.797+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:22:33.800+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:22:33.800+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:22:33.802+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:22:33.802+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:22:33.808+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.047 seconds
+[2026-12-23T16:23:04.952+0000] {processor.py:161} INFO - Started process (PID=2100) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:23:04.953+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:23:04.953+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:23:04.953+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:23:04.965+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:23:05.045+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:23:05.045+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:23:05.052+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:23:05.052+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:23:05.053+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:23:05.053+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:23:05.054+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:23:05.054+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:23:05.058+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:23:05.058+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:23:05.061+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:23:05.061+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:23:05.061+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:23:05.061+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:23:05.064+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.114 seconds
+[2026-12-23T16:23:35.187+0000] {processor.py:161} INFO - Started process (PID=2158) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:23:35.187+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:23:35.190+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:23:35.190+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:23:35.203+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:23:35.209+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:23:35.209+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:23:35.218+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:23:35.218+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:23:35.220+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:23:35.220+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:23:35.221+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:23:35.221+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:23:35.224+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:23:35.224+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:23:35.228+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:23:35.228+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:23:35.228+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:23:35.228+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:23:35.231+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.047 seconds
+[2026-12-23T16:24:05.724+0000] {processor.py:161} INFO - Started process (PID=2216) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:24:05.725+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:24:05.725+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:24:05.725+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:24:05.734+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:24:05.742+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:24:05.742+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:24:05.751+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:24:05.751+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:24:05.754+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:24:05.754+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:24:05.754+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:24:05.754+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:24:05.757+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:24:05.757+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:24:05.758+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:24:05.758+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:24:05.759+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:24:05.758+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:24:05.762+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.041 seconds
+[2026-12-23T16:24:36.277+0000] {processor.py:161} INFO - Started process (PID=2274) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:24:36.278+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:24:36.279+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:24:36.279+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:24:36.288+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:24:36.294+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:24:36.294+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:24:36.304+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:24:36.304+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:24:36.306+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:24:36.306+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:24:36.307+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:24:36.307+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:24:36.310+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:24:36.310+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:24:36.314+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:24:36.313+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:24:36.314+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:24:36.314+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:24:36.318+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.043 seconds
+[2026-12-23T16:25:06.789+0000] {processor.py:161} INFO - Started process (PID=2332) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:25:06.791+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:25:06.792+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:25:06.792+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:25:06.804+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:25:06.812+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:25:06.812+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:25:06.819+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:25:06.819+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:25:06.821+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:25:06.821+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:25:06.821+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:25:06.821+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:25:06.824+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:25:06.824+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:25:06.827+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:25:06.827+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:25:06.827+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:25:06.827+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:25:06.833+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.046 seconds
+[2026-12-23T16:25:37.376+0000] {processor.py:161} INFO - Started process (PID=2390) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:25:37.378+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:25:37.378+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:25:37.378+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:25:37.391+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:25:37.398+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:25:37.398+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:25:37.406+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:25:37.405+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:25:37.407+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:25:37.407+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:25:37.408+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:25:37.407+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:25:37.410+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:25:37.410+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:25:37.414+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:25:37.414+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:25:37.414+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:25:37.414+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:25:37.417+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.043 seconds
+[2026-12-23T16:26:07.955+0000] {processor.py:161} INFO - Started process (PID=2448) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:26:07.956+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:26:07.958+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:26:07.957+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:26:07.967+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:26:07.972+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:26:07.972+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:26:07.981+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:26:07.981+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:26:07.983+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:26:07.983+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:26:07.983+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:26:07.983+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:26:07.987+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:26:07.987+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:26:07.991+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:26:07.991+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:26:07.991+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:26:07.991+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:26:07.995+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.042 seconds
+[2026-12-23T16:26:38.470+0000] {processor.py:161} INFO - Started process (PID=2506) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:26:38.471+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:26:38.472+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:26:38.471+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:26:38.481+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:26:38.486+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:26:38.486+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:26:38.496+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:26:38.496+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:26:38.498+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:26:38.498+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:26:38.498+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:26:38.498+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:26:38.501+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:26:38.501+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:26:38.505+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:26:38.505+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:26:38.505+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:26:38.505+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:26:38.514+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.047 seconds
+[2026-12-23T16:27:08.949+0000] {processor.py:161} INFO - Started process (PID=2564) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:27:08.950+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:27:08.951+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:27:08.951+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:27:08.964+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:27:08.972+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:27:08.972+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:27:08.979+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:27:08.979+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:27:08.982+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:27:08.981+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:27:08.983+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:27:08.983+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:27:08.989+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:27:08.989+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:27:08.991+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:27:08.991+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:27:08.991+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:27:08.991+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:27:08.994+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.047 seconds
+[2026-12-23T16:27:39.480+0000] {processor.py:161} INFO - Started process (PID=2622) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:27:39.482+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:27:39.483+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:27:39.483+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:27:39.496+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:27:39.503+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:27:39.503+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:27:39.510+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:27:39.510+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:27:39.512+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:27:39.511+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:27:39.513+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:27:39.512+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:27:39.516+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:27:39.516+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:27:39.519+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:27:39.519+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:27:39.519+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:27:39.519+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:27:39.522+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.045 seconds
+[2026-12-23T16:28:10.008+0000] {processor.py:161} INFO - Started process (PID=2680) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:28:10.008+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:28:10.009+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:28:10.009+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:28:10.020+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:28:10.028+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:28:10.027+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:28:10.035+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:28:10.035+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:28:10.038+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:28:10.037+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:28:10.038+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:28:10.038+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:28:10.041+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:28:10.041+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:28:10.043+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:28:10.043+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:28:10.043+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:28:10.043+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:28:10.048+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.043 seconds
+[2026-12-23T16:28:40.618+0000] {processor.py:161} INFO - Started process (PID=2738) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:28:40.619+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:28:40.619+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:28:40.619+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:28:40.633+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:28:40.639+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:28:40.639+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:28:40.649+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:28:40.649+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:28:40.653+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:28:40.650+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:28:40.653+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:28:40.653+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:28:40.656+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:28:40.656+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:28:40.659+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:28:40.659+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:28:40.660+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:28:40.660+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:28:40.665+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.050 seconds
+[2026-12-23T16:29:11.257+0000] {processor.py:161} INFO - Started process (PID=2796) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:29:11.258+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:29:11.260+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:29:11.260+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:29:11.271+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:29:11.278+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:29:11.278+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:29:11.286+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:29:11.286+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:29:11.288+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:29:11.288+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:29:11.289+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:29:11.289+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:29:11.293+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:29:11.293+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:29:11.295+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:29:11.294+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:29:11.295+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:29:11.295+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:29:11.302+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.048 seconds
+[2026-12-23T16:29:41.930+0000] {processor.py:161} INFO - Started process (PID=2854) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:29:41.930+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:29:41.931+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:29:41.931+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:29:41.943+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:29:41.949+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:29:41.948+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:29:41.956+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:29:41.956+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:29:41.958+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:29:41.958+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:29:41.959+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:29:41.959+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:29:41.962+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:29:41.962+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:29:41.964+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:29:41.964+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:29:41.964+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:29:41.964+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:29:41.971+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.044 seconds
+[2026-12-23T16:30:12.551+0000] {processor.py:161} INFO - Started process (PID=2912) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:30:12.552+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:30:12.554+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:30:12.554+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:30:12.570+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:30:12.576+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:30:12.576+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:30:12.585+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:30:12.585+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:30:12.587+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:30:12.587+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:30:12.587+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:30:12.587+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:30:12.590+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:30:12.590+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:30:12.591+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:30:12.591+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:30:12.592+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:30:12.592+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:30:12.595+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.047 seconds
+[2026-12-23T16:30:43.163+0000] {processor.py:161} INFO - Started process (PID=2970) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:30:43.164+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:30:43.166+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:30:43.165+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:30:43.178+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:30:43.186+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:30:43.186+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:30:43.194+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:30:43.194+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:30:43.196+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:30:43.196+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:30:43.197+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:30:43.197+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:30:43.201+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:30:43.201+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:30:43.203+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:30:43.203+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:30:43.203+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:30:43.203+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:30:43.206+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.046 seconds
+[2026-12-23T16:31:13.847+0000] {processor.py:161} INFO - Started process (PID=3028) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:31:13.847+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:31:13.848+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:31:13.848+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:31:13.860+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:31:13.868+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:31:13.868+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:31:13.876+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:31:13.875+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:31:13.878+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:31:13.878+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:31:13.878+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:31:13.878+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:31:13.881+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:31:13.881+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:31:13.883+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:31:13.883+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:31:13.883+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:31:13.883+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:31:13.889+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.047 seconds
+[2026-12-23T16:31:44.568+0000] {processor.py:161} INFO - Started process (PID=3086) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:31:44.568+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:31:44.569+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:31:44.569+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:31:44.581+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:31:44.590+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:31:44.590+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:31:44.597+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:31:44.597+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:31:44.600+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:31:44.600+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:31:44.600+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:31:44.600+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:31:44.604+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:31:44.604+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:31:44.607+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:31:44.607+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:31:44.607+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:31:44.607+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:31:44.610+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.045 seconds
+[2026-12-23T16:32:15.491+0000] {processor.py:161} INFO - Started process (PID=3144) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:32:15.492+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:32:15.495+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:32:15.495+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:32:15.515+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:32:15.527+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:32:15.527+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:32:15.541+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:32:15.541+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:32:15.546+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:32:15.546+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:32:15.547+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:32:15.547+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:32:15.552+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:32:15.552+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:32:15.557+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:32:15.556+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:32:15.557+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:32:15.557+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:32:15.568+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.082 seconds
+[2026-12-23T16:41:47.657+0000] {processor.py:161} INFO - Started process (PID=3191) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:41:47.658+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:41:47.660+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:41:47.660+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:41:47.695+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:41:47.711+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:41:47.711+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:41:47.736+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:41:47.735+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:41:47.741+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:41:47.741+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:41:47.742+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:41:47.742+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:41:47.748+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:41:47.748+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:41:47.756+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:41:47.755+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:41:47.756+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:41:47.756+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:41:47.768+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.117 seconds
+[2026-12-23T16:42:18.929+0000] {processor.py:161} INFO - Started process (PID=3249) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:42:18.932+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:42:18.940+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:42:18.939+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:42:19.004+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:42:19.026+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:42:19.026+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:42:19.059+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:42:19.058+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:42:19.065+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:42:19.065+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:42:19.069+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:42:19.068+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:42:19.078+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:42:19.078+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:42:19.085+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:42:19.084+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:42:19.085+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:42:19.085+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:42:19.099+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.192 seconds
+[2026-12-23T16:45:37.844+0000] {processor.py:161} INFO - Started process (PID=3297) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:45:37.845+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:45:37.848+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:45:37.847+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:45:37.875+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:45:37.886+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:45:37.886+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:45:37.905+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:45:37.904+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:45:37.911+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:45:37.909+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:45:37.912+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:45:37.912+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:45:37.917+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:45:37.916+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:45:37.921+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:45:37.921+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:45:37.921+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:45:37.921+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:45:37.931+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.092 seconds
+[2026-12-23T16:46:08.292+0000] {processor.py:161} INFO - Started process (PID=3355) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:46:08.295+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:46:08.297+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:46:08.297+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:46:08.315+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:46:08.330+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:46:08.330+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:46:08.351+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:46:08.351+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:46:08.355+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:46:08.355+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:46:08.356+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:46:08.355+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:46:08.364+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:46:08.364+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:46:08.369+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:46:08.369+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:46:08.370+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:46:08.370+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:46:08.382+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.095 seconds
+[2026-12-23T16:46:39.131+0000] {processor.py:161} INFO - Started process (PID=3413) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:46:39.131+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:46:39.133+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:46:39.133+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:46:39.156+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:46:39.171+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:46:39.171+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:46:39.187+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:46:39.187+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:46:39.191+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:46:39.191+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:46:39.192+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:46:39.192+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:46:39.197+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:46:39.197+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:46:39.202+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:46:39.202+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:46:39.203+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:46:39.203+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:46:39.212+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.086 seconds
+[2026-12-23T16:47:09.695+0000] {processor.py:161} INFO - Started process (PID=3471) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:47:09.696+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:47:09.698+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:47:09.697+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:47:09.725+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:47:09.736+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:47:09.735+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:47:09.756+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:47:09.756+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:47:09.761+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:47:09.761+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:47:09.762+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:47:09.762+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:47:09.767+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:47:09.767+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:47:09.774+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:47:09.773+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:47:09.774+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:47:09.774+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:47:09.786+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.097 seconds
+[2026-12-23T16:47:40.678+0000] {processor.py:161} INFO - Started process (PID=3529) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:47:40.679+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:47:40.682+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:47:40.682+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:47:40.705+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:47:40.724+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:47:40.724+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:47:40.747+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:47:40.746+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:47:40.751+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:47:40.750+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:47:40.752+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:47:40.752+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:47:40.762+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:47:40.762+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:47:40.769+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:47:40.769+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:47:40.770+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:47:40.770+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:47:40.777+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.105 seconds
+[2026-12-23T16:48:10.878+0000] {processor.py:161} INFO - Started process (PID=3587) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:48:10.880+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:48:10.881+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:48:10.881+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:48:10.898+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:48:10.909+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:48:10.909+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:48:10.924+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:48:10.924+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:48:10.927+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:48:10.926+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:48:10.927+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:48:10.927+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:48:10.932+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:48:10.932+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:48:10.935+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:48:10.935+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:48:10.935+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:48:10.935+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:48:10.942+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.069 seconds
+[2026-12-23T16:48:41.324+0000] {processor.py:161} INFO - Started process (PID=3645) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:48:41.325+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:48:41.326+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:48:41.326+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:48:41.348+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:48:41.362+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:48:41.362+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:48:41.380+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:48:41.380+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:48:41.385+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:48:41.384+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:48:41.389+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:48:41.389+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:48:41.395+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:48:41.395+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:48:41.400+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:48:41.399+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:48:41.400+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:48:41.400+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:48:41.408+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.088 seconds
+[2026-12-23T16:49:11.955+0000] {processor.py:161} INFO - Started process (PID=3703) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:49:11.957+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:49:11.958+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:49:11.958+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:49:11.987+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:49:12.000+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:49:11.999+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:49:12.024+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:49:12.024+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:49:12.029+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:49:12.029+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:49:12.030+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:49:12.030+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:49:12.037+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:49:12.037+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:49:12.041+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:49:12.041+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:49:12.045+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:49:12.045+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:49:12.056+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.106 seconds
+[2026-12-23T16:49:42.298+0000] {processor.py:161} INFO - Started process (PID=3761) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:49:42.301+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:49:42.304+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:49:42.304+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:49:42.332+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:49:42.344+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:49:42.344+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:49:42.363+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:49:42.362+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:49:42.367+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:49:42.367+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:49:42.369+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:49:42.368+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:49:42.375+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:49:42.375+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:49:42.381+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:49:42.381+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:49:42.382+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:49:42.382+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:49:42.389+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.096 seconds
+[2026-12-23T16:50:12.634+0000] {processor.py:161} INFO - Started process (PID=3819) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:50:12.636+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:50:12.638+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:50:12.637+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:50:12.660+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:50:12.675+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:50:12.674+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:50:12.692+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:50:12.692+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:50:12.698+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:50:12.698+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:50:12.699+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:50:12.699+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:50:12.705+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:50:12.705+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:50:12.710+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:50:12.710+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:50:12.711+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:50:12.711+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:50:12.718+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.089 seconds
+[2026-12-23T16:50:43.066+0000] {processor.py:161} INFO - Started process (PID=3877) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:50:43.068+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:50:43.070+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:50:43.070+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:50:43.091+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:50:43.107+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:50:43.107+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:50:43.123+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:50:43.123+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:50:43.125+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:50:43.125+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:50:43.130+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:50:43.130+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:50:43.134+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:50:43.134+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:50:43.137+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:50:43.137+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:50:43.137+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:50:43.137+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:50:43.144+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.082 seconds
+[2026-12-23T16:51:13.476+0000] {processor.py:161} INFO - Started process (PID=3935) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:51:13.477+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:51:13.479+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:51:13.478+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:51:13.498+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:51:13.509+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:51:13.509+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:51:13.524+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:51:13.524+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:51:13.527+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:51:13.526+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:51:13.530+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:51:13.530+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:51:13.535+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:51:13.535+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:51:13.539+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:51:13.538+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:51:13.539+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:51:13.539+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:51:13.547+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.075 seconds
+[2026-12-23T16:51:43.867+0000] {processor.py:161} INFO - Started process (PID=3993) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:51:43.868+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:51:43.870+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:51:43.870+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:51:43.896+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:51:43.908+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:51:43.908+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:51:43.922+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:51:43.922+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:51:43.926+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:51:43.925+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:51:43.927+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:51:43.927+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:51:43.932+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:51:43.932+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:51:43.935+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:51:43.935+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:51:43.935+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:51:43.935+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:51:43.941+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.079 seconds
+[2026-12-23T16:52:14.249+0000] {processor.py:161} INFO - Started process (PID=4051) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:52:14.250+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:52:14.252+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:52:14.252+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:52:14.271+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:52:14.285+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:52:14.285+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:52:14.304+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:52:14.304+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:52:14.307+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:52:14.307+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:52:14.309+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:52:14.309+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:52:14.314+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:52:14.314+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:52:14.318+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:52:14.318+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:52:14.318+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:52:14.318+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:52:14.329+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.085 seconds
+[2026-12-23T16:52:45.281+0000] {processor.py:161} INFO - Started process (PID=4109) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:52:45.282+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py for tasks to queue
+[2026-12-23T16:52:45.285+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:52:45.285+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:52:45.349+0000] {processor.py:840} INFO - DAG(s) 'example_subdag_operator.section-1', 'example_subdag_operator.section-2', 'example_subdag_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py
+[2026-12-23T16:52:45.361+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:52:45.360+0000] {dag.py:3089} INFO - Sync 3 DAGs
+[2026-12-23T16:52:45.406+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:52:45.405+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator to 2022-01-01 00:00:00+00:00, run_after=2022-01-01 00:00:00+00:00
+[2026-12-23T16:52:45.412+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:52:45.411+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:52:45.416+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:52:45.415+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:52:45.428+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:52:45.428+0000] {dag.py:3089} INFO - Sync 2 DAGs
+[2026-12-23T16:52:45.436+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:52:45.436+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-1 to None, run_after=None
+[2026-12-23T16:52:45.437+0000] {logging_mixin.py:188} INFO - [2026-12-23T16:52:45.437+0000] {dag.py:3947} INFO - Setting next_dagrun for example_subdag_operator.section-2 to None, run_after=None
+[2026-12-23T16:52:45.456+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_subdag_operator.py took 0.182 seconds
