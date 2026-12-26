@@ -7,6 +7,7 @@ hourly as (
         s.city_name,
         s.state_name,
         s.country,
+        date_trunc(day, h.weather_datetime)::date as date,
         time(h.weather_datetime) as hourly_timestamp,
         concat(round(h.temperature_2m, 2), '°C') as temperature,
         concat(round(h.relative_humidity_2m, 2), '%') as humidity,

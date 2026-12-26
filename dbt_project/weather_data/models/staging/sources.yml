@@ -24,8 +24,16 @@ models:
   - name: stg_daily_weather_data
     description: Daily weather data for the weather data project
     columns:
-      - name: city_name
+      - name: daily_timestamp
         description: The unique key for each city.
+        data_tests:
+          - not_null
+      - name: min_temperature
+        description: This tell us minimum temprature for the day.
+        data_tests:
+          - not_null
+      - name: max_temperature
+        description: This tell us maximum temprature for the day.
         data_tests:
           - not_null
 
@@ -33,7 +41,7 @@ models:
   - name: stg_hourly_weather_data
     description: Hourly weather data for the weather data project
     columns:
-      - name: city_name
+      - name: hourly_timestamp
         description: The unique key for each city.
         data_tests:
           - not_null
